@@ -32,9 +32,9 @@ modules:
         QXLSX_ROOT: /run/build/easykiconverter/qlsx-root/QXlsx
     sources:
       - type: git
-        url: https://github.com/tangsangsimida/EasyKiConverter.git
-        tag: v3.1.14
-        commit: c101945e62f2e75611ea17bacfbaee2429ad6771
+        url: https://github.com/EasyKiconverter/EasyKiConverter.git
+        tag: v3.1.15
+        commit: 818fbd1828d1ff36e7d4ad6a26807fb10281571a
       - type: archive
         url: https://github.com/QtExcel/QXlsx/archive/9f545935a1effa0144ba76598e95a7597210553a.tar.gz
         sha256: 4629430e80a4a9f9917526b2b02ad0f3d347551560e1f94a8a58434f457e27a6
